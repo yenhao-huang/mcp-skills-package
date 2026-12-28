@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>聯盟戰棋｜每週回放</title>
+<style>
+  body { margin: auto; max-width: 1100px; padding: 4vw; background: #101922; color: #edf3fa; font: 16px/1.6 system-ui }
+  a, small { color: #82e6cf }
+  nav, section { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 }
+  button, article { background: #1e3041; border: 1px solid #385367; color: inherit; padding: 14px; border-radius: 10px }
+  button { cursor: pointer; font: inherit }
+  button:hover, button:focus-visible { background: #305166 }
+  article { flex: 1 1 40% }
+  img, video { display: block; width: 100%; margin-top: 8px }
+  @media(max-width: 620px) { article { flex-basis: 100% } }
+</style>
+<header>
+  <small>2026/12/21 — 12/27　聯盟戰棋 · 每週回放</small>
+  <p>範例節錄三局。未附本機素材，可點時間連結觀看原片。回合時間為近似值。</p>
+</header>
+<main></main>
+<script>
+const games = [
+  {
+    player: '幻滅', date: '12/25', game: 14, rank: 6, field: '河蟹派對',
+    proof: '圖示比對', picks: ['物盡其用', '鍛造器套娃', '治療法球 II'],
+    source: 'https://www.bilibili.com/video/BV1eVSTznETC/?p=9',
+    times: [1777, 2291, 2763, 2034, 2971, 3187, 3246], clips: [], images: []
+  },
+  {
+    player: '幻滅', date: '12/27', game: 1, rank: 1, field: '未拍到',
+    proof: '已選清單', picks: ['遠征', '源計劃上行鏈路', '版稅'],
+    source: 'https://www.bilibili.com/video/BV1AM27z9Ea4/?p=1',
+    times: [1, 524, 986, 267, 1215, 1400, 2032], clips: [], images: []
+  },
+  {
+    player: '幻滅', date: '12/27', game: 2, rank: 3, field: '待辨識',
+    proof: '圖示比對', picks: ['征戰之路', '坦克學徒', '獲得28金幣'],
+    source: 'https://www.bilibili.com/video/BV1AM27z9Ea4/?p=2',
+    times: [277, 746, 1184, 530, 1443, 1628, 2171], clips: [], images: []
+  }
+]
+const main = document.querySelector('main')
+function add(parent, tag, text = '') {
+  const el = document.createElement(tag)
+  el.textContent = text
+  parent.append(el)
+  return el
+}
+function render(player, date, game) {
+  main.replaceChildren()
+  const nav = add(main, 'nav')
+  const button = (label, ...args) => {
+    add(nav, 'button', label).onclick = () => render(...args)
+  }
+  if (player) button('← 實況主')
+  if (date) button('← ' + player, player)
+  if (game) button('← ' + date, player, date)
+  const matches = games.filter(g => (!player || player === g.player) && (!date || date === g.date))
+  const rank = g => '第 ' + g.game + ' 局 · ' + (g.rank ? '第 ' + g.rank + ' 名' : '名次待確認')
+  if (!game) {
+    add(main, 'h1', !player ? '選擇實況主' : date ? player + ' · ' + date + ' 選擇對局' : player + ' · 選擇日期')
+    main.append(nav)
+    if (!player) new Set(matches.map(g => g.player)).forEach(p => button(p, p))
+    else if (!date) new Set(matches.map(g => g.date)).forEach(d => button(d, player, d))
+    else matches.forEach(g => button(rank(g), player, date, g))
+    return
+  }
+  add(main, 'h1', player + ' · ' + date + ' · ' + rank(game))
+  add(main, 'p', '場地　' + game.field)
+  function replay(parent, i) {
+    const seconds = game.times[i]
+    if (seconds == null) return
+    const url = new URL(game.source)
+    url.searchParams.set('t', seconds)
+    const a = add(parent, 'a', '原片 ' + Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0') + ' ↗')
+    a.href = url.href
+    a.target = '_blank'
+    a.rel = 'noopener'
+  }
+  add(main, 'h2', '海克斯最終選擇 · ' + game.proof)
+  const tabs = add(main, 'section')
+  const preview = add(main, 'div')
+  function select(i, play) {
+    preview.replaceChildren()
+    add(preview, 'strong', game.picks[i] + '　')
+    replay(preview, i)
+    if (!game.clips[i]) return add(preview, 'p', '未附選牌影片')
+    const video = add(preview, 'video')
+    video.controls = true
+    video.playsInline = true
+    video.src = game.clips[i]
+    if (play) video.play().catch(() => {})
+  }
+  game.picks.forEach((pick, i) => {
+    add(tabs, 'button', (i + 1) + ' · ' + pick).onclick = () => select(i, true)
+  })
+  select(0, false)
+  add(main, 'h2', '陣容版面')
+  const boards = add(main, 'section')
+  for (const [i, label] of ['2-5', '4-5', '5-1', '結束'].entries()) {
+    const card = add(boards, 'article')
+    add(card, 'strong', label + '　')
+    replay(card, i + 3)
+    if (!game.images[i]) {
+      add(card, 'p', '未附截圖')
+      continue
+    }
+    const zoom = add(card, 'a')
+    zoom.href = game.images[i]
+    zoom.target = '_blank'
+    const img = add(zoom, 'img')
+    img.src = game.images[i]
+    img.alt = label + ' 陣容，點擊放大'
+  }
+}
+render()
+</script>
+</html>
