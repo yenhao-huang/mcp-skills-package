@@ -1,0 +1,495 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 838" width="1200" height="838" font-family="Arial, sans-serif" font-weight="bold">
+<rect width="100%" height="100%" fill="#17202a"/>
+<text x="600" y="44.2" fill="#fff" font-size="30" text-anchor="middle">NVIDIA L40   /   AD102 GPU</text>
+<text x="600" y="75.12" fill="#b5d4e8" font-size="18" text-anchor="middle">12 GPCs    •    71 active TPCs    •    142 active SMs    •    18,176 CUDA cores    •    568 Tensor Cores</text>
+<rect x="24" y="96" width="1152" height="40" fill="#29699a" rx="3"/>
+<text x="600" y="122.12" fill="#fff" font-size="18" text-anchor="middle">PCI Express 4.0 ×16   /   Host Interface</text>
+<rect x="24" y="144" width="1152" height="36" fill="#af510c" rx="3"/>
+<text x="600" y="168.12" fill="#fff" font-size="18" text-anchor="middle">GigaThread Engine</text>
+<rect x="24" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="115" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="31" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="58" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="34" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="34" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="88" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="115" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="91" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="91" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="145" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="172" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="148" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="148" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="31" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="58" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="34" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="34" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="88" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="115" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="91" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="91" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="145" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="172" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="148" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="148" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="218" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="309" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="225" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="252" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="228" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="228" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="282" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="309" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="285" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="285" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="339" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="366" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="342" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="342" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="225" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="252" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="228" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="228" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="282" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="309" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="285" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="285" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="339" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="366" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="342" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="342" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="412" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="503" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="419" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="446" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="422" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="422" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="476" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="503" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="479" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="479" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="533" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="560" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="536" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="536" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="419" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="446" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="422" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="422" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="476" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="503" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="479" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="479" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="533" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="560" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="536" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="536" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="606" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="697" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="613" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="640" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="616" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="616" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="670" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="697" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="673" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="673" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="727" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="754" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="730" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="730" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="613" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="640" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="616" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="616" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="670" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="697" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="673" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="673" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="727" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="754" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="730" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="730" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="800" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="891" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="807" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="834" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="810" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="810" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="864" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="891" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="867" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="867" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="921" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="948" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="924" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="924" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="807" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="834" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="810" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="810" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="864" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="891" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="867" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="867" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="921" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="948" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="924" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="924" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="994" y="192" width="182" height="190" fill="#384552" rx="3"/>
+<text x="1085" y="215.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="1001" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1028" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1004" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1004" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1058" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1085" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1061" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1061" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1115" y="226" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1142" y="240.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1118" y="245" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="260.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1118" y="270" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="285.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1001" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1028" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1004" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1004" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1058" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1085" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1061" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1061" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1115" y="301" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1142" y="315.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1118" y="320" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="335.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1118" y="345" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="360.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="24" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="115" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="31" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="58" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="34" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="34" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="88" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="115" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="91" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="91" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="145" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="172" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="148" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="148" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="31" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="58" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="34" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="34" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="58" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="88" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="115" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="91" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="91" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="115" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="145" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="172" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="148" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="148" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="172" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="218" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="309" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="225" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="252" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="228" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="228" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="282" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="309" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="285" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="285" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="339" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="366" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="342" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="342" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="225" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="252" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="228" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="228" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="252" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="282" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="309" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="285" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="285" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="309" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="339" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="366" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="342" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="342" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="366" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="412" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="503" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="419" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="446" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="422" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="422" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="476" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="503" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="479" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="479" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="533" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="560" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="536" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="536" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="419" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="446" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="422" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="422" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="446" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="476" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="503" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="479" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="479" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="503" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="533" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="560" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="536" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="536" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="560" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="606" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="697" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="613" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="640" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="616" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="616" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="670" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="697" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="673" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="673" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="727" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="754" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="730" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="730" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="613" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="640" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="616" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="616" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="640" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="670" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="697" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="673" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="673" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="697" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="727" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="754" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="730" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="730" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="754" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="800" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="891" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="807" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="834" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="810" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="810" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="864" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="891" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="867" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="867" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="921" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="948" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="924" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="924" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="807" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="834" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="810" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="810" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="834" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="864" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="891" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="867" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="867" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="891" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="921" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="948" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="924" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="924" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="948" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="994" y="462" width="182" height="190" fill="#384552" rx="3"/>
+<text x="1085" y="485.44" fill="#fff" font-size="16" text-anchor="middle">GPC</text>
+<rect x="1001" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1028" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1004" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1004" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1058" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1085" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1061" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1061" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1115" y="496" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1142" y="510.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1118" y="515" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="530.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1118" y="540" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="555.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1001" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1028" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1004" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1004" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1028" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1058" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1085" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1061" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1061" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1085" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1115" y="571" width="54" height="71" fill="#19616e" rx="3"/>
+<text x="1142" y="585.08" fill="#fff" font-size="12" text-anchor="middle">TPC</text>
+<rect x="1118" y="590" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="605.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="1118" y="615" width="48" height="23" fill="#487613" rx="3"/>
+<text x="1142" y="630.92" fill="#fff" font-size="13" text-anchor="middle">SM</text>
+<rect x="24" y="394" width="1152" height="56" fill="#29699a" rx="3"/>
+<text x="600" y="428.12" fill="#fff" font-size="18" text-anchor="middle">96 MiB   /   Shared L2 Cache</text>
+<rect x="24" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="66.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="121" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="163.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="218" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="260.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="315" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="357.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="412" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="454.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="509" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="551.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="606" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="648.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="703" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="745.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="800" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="842.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="897" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="939.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="994" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="1036.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="1091" y="664" width="85" height="37" fill="#19616e" rx="3"/>
+<text x="1133.5" y="687.6" fill="#fff" font-size="15" text-anchor="middle">32-bit</text>
+<rect x="24" y="711" width="1152" height="50" fill="#29699a" rx="3"/>
+<text x="600" y="743.14" fill="#fff" font-size="21" text-anchor="middle">48 GB GDDR6 ECC    •    384-bit memory interface    •    864 GB/s peak bandwidth</text>
+<text x="600" y="789.44" fill="#c8deef" font-size="16" text-anchor="middle">Full AD102 layout shown. L40 enables 71 of 72 TPCs. Disabled TPC location is unspecified.</text>
+<text x="600" y="817.1" fill="#b5d4e8" font-size="15" text-anchor="middle">Compute and memory schematic   /   NVIDIA Ada whitepaper, Fig. 1 and Appendix C</text>
+</svg>
