@@ -12,4 +12,14 @@ description: 調查 GPU、CPU 或加速器的硬體架構，附架構圖及上�
 3. 用一張短表比較前代與本代的運算單元、快取、記憶體容量及頻寬。區分每核心與全晶片數值，核對單位。用一兩句解釋最重要的變化如何影響使用者的工作負載，避免把峰值規格當成實測加速。
 4. 交付前核對圖、表與型號一致。若追蹤進度，依 [狀態規則](references/rules/state-rules.md) 在 STATE.md 記錄型號、圖源與比較依據。
 
-例如調查 L40，可查 [NVIDIA Ada 白皮書](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf) 的圖 1、圖 5 及附錄 C。完整 AD102 有 144 個 SM，L40 啟用 142 個，原廠表 4 以 A40 為對照。
+## L40 架構圖範例
+
+下圖依 NVIDIA Ada 白皮書重繪。調查其他型號時，請換成對應架構與規格。
+
+**整體晶片**　[圖 1](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=7) 顯示完整 AD102 的 144 個 SM。依[附錄 C 表 4](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=37)，L40 啟用 142 個，上一代 A40 為 84 個。
+
+![L40 使用的 AD102 完整晶片配置示意圖](references/templates/L40-GPU.svg)
+
+**單一 SM**　[圖 5](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=11) 顯示 Ada SM 的四個運算分區與共用的 L1 快取及共享記憶體。
+
+![Ada SM 內部架構示意圖](references/templates/L40-SM.svg)

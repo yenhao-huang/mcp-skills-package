@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1090" width="1200" height="1090" font-family="Arial, sans-serif" font-weight="bold">
+<rect width="100%" height="100%" fill="#17202a"/>
+<text x="600" y="44.2" fill="#fff" font-size="30" text-anchor="middle">NVIDIA L40   /   Ada Streaming Multiprocessor</text>
+<text x="600" y="75.12" fill="#b5d4e8" font-size="18" text-anchor="middle">128 CUDA cores    •    4 Tensor Cores    •    1 RT Core    •    256 KB register file</text>
+<rect x="24" y="96" width="1152" height="40" fill="#29699a" rx="3"/>
+<text x="600" y="122.12" fill="#fff" font-size="18" text-anchor="middle">L1 Instruction Cache</text>
+<rect x="24" y="148" width="570" height="380" fill="#384552" rx="3"/>
+<rect x="34" y="158" width="550" height="34" fill="#29699a" rx="3"/>
+<text x="309" y="181.12" fill="#fff" font-size="18" text-anchor="middle">L0 Instruction Cache</text>
+<rect x="34" y="197" width="550" height="34" fill="#af510c" rx="3"/>
+<text x="309" y="220.12" fill="#fff" font-size="18" text-anchor="middle">Warp Scheduler</text>
+<rect x="34" y="236" width="550" height="34" fill="#813d0c" rx="3"/>
+<text x="309" y="259.12" fill="#fff" font-size="18" text-anchor="middle">Dispatch Unit</text>
+<rect x="34" y="275" width="550" height="34" fill="#19616e" rx="3"/>
+<text x="309" y="298.12" fill="#fff" font-size="18" text-anchor="middle">Register File   •   16,384 × 32-bit</text>
+<rect x="34" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="404" y="314" width="180" height="161" fill="#487613" rx="3"/>
+<text x="494" y="391.82" fill="#fff" font-size="23" text-anchor="middle">Tensor Core</text>
+<text x="494" y="418.44" fill="#fff" font-size="16" text-anchor="middle">4th Gen</text>
+<rect x="34" y="482" width="365" height="36" fill="#823932" rx="3"/>
+<text x="216.5" y="506.12" fill="#fff" font-size="18" text-anchor="middle">Load / Store</text>
+<rect x="404" y="482" width="180" height="36" fill="#823932" rx="3"/>
+<text x="494" y="506.12" fill="#fff" font-size="18" text-anchor="middle">SFU</text>
+<rect x="606" y="148" width="570" height="380" fill="#384552" rx="3"/>
+<rect x="616" y="158" width="550" height="34" fill="#29699a" rx="3"/>
+<text x="891" y="181.12" fill="#fff" font-size="18" text-anchor="middle">L0 Instruction Cache</text>
+<rect x="616" y="197" width="550" height="34" fill="#af510c" rx="3"/>
+<text x="891" y="220.12" fill="#fff" font-size="18" text-anchor="middle">Warp Scheduler</text>
+<rect x="616" y="236" width="550" height="34" fill="#813d0c" rx="3"/>
+<text x="891" y="259.12" fill="#fff" font-size="18" text-anchor="middle">Dispatch Unit</text>
+<rect x="616" y="275" width="550" height="34" fill="#19616e" rx="3"/>
+<text x="891" y="298.12" fill="#fff" font-size="18" text-anchor="middle">Register File   •   16,384 × 32-bit</text>
+<rect x="616" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="314" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="314" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="336.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="355" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="355" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="377.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="396" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="396" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="418.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="437" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="437" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="459.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="986" y="314" width="180" height="161" fill="#487613" rx="3"/>
+<text x="1076" y="391.82" fill="#fff" font-size="23" text-anchor="middle">Tensor Core</text>
+<text x="1076" y="418.44" fill="#fff" font-size="16" text-anchor="middle">4th Gen</text>
+<rect x="616" y="482" width="365" height="36" fill="#823932" rx="3"/>
+<text x="798.5" y="506.12" fill="#fff" font-size="18" text-anchor="middle">Load / Store</text>
+<rect x="986" y="482" width="180" height="36" fill="#823932" rx="3"/>
+<text x="1076" y="506.12" fill="#fff" font-size="18" text-anchor="middle">SFU</text>
+<rect x="24" y="540" width="570" height="380" fill="#384552" rx="3"/>
+<rect x="34" y="550" width="550" height="34" fill="#29699a" rx="3"/>
+<text x="309" y="573.12" fill="#fff" font-size="18" text-anchor="middle">L0 Instruction Cache</text>
+<rect x="34" y="589" width="550" height="34" fill="#af510c" rx="3"/>
+<text x="309" y="612.12" fill="#fff" font-size="18" text-anchor="middle">Warp Scheduler</text>
+<rect x="34" y="628" width="550" height="34" fill="#813d0c" rx="3"/>
+<text x="309" y="651.12" fill="#fff" font-size="18" text-anchor="middle">Dispatch Unit</text>
+<rect x="34" y="667" width="550" height="34" fill="#19616e" rx="3"/>
+<text x="309" y="690.12" fill="#fff" font-size="18" text-anchor="middle">Register File   •   16,384 × 32-bit</text>
+<rect x="34" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="34" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="55.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="218" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="239.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="80" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="101.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="264" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="285.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="126" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="147.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="310" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="331.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="172" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="193.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="356" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="377.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="404" y="706" width="180" height="161" fill="#487613" rx="3"/>
+<text x="494" y="783.82" fill="#fff" font-size="23" text-anchor="middle">Tensor Core</text>
+<text x="494" y="810.44" fill="#fff" font-size="16" text-anchor="middle">4th Gen</text>
+<rect x="34" y="874" width="365" height="36" fill="#823932" rx="3"/>
+<text x="216.5" y="898.12" fill="#fff" font-size="18" text-anchor="middle">Load / Store</text>
+<rect x="404" y="874" width="180" height="36" fill="#823932" rx="3"/>
+<text x="494" y="898.12" fill="#fff" font-size="18" text-anchor="middle">SFU</text>
+<rect x="606" y="540" width="570" height="380" fill="#384552" rx="3"/>
+<rect x="616" y="550" width="550" height="34" fill="#29699a" rx="3"/>
+<text x="891" y="573.12" fill="#fff" font-size="18" text-anchor="middle">L0 Instruction Cache</text>
+<rect x="616" y="589" width="550" height="34" fill="#af510c" rx="3"/>
+<text x="891" y="612.12" fill="#fff" font-size="18" text-anchor="middle">Warp Scheduler</text>
+<rect x="616" y="628" width="550" height="34" fill="#813d0c" rx="3"/>
+<text x="891" y="651.12" fill="#fff" font-size="18" text-anchor="middle">Dispatch Unit</text>
+<rect x="616" y="667" width="550" height="34" fill="#19616e" rx="3"/>
+<text x="891" y="690.12" fill="#fff" font-size="18" text-anchor="middle">Register File   •   16,384 × 32-bit</text>
+<rect x="616" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="706" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="706" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="728.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="747" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="747" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="769.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="788" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="788" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="810.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="616" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="637.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="800" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="821.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="662" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="683.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="846" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="867.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="708" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="729.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="892" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="913.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="754" y="829" width="43" height="38" fill="#567f0e" rx="3"/>
+<text x="775.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP32</text>
+<rect x="938" y="829" width="43" height="38" fill="#386530" rx="3"/>
+<text x="959.5" y="851.74" fill="#fff" font-size="11" text-anchor="middle">FP/INT</text>
+<rect x="986" y="706" width="180" height="161" fill="#487613" rx="3"/>
+<text x="1076" y="783.82" fill="#fff" font-size="23" text-anchor="middle">Tensor Core</text>
+<text x="1076" y="810.44" fill="#fff" font-size="16" text-anchor="middle">4th Gen</text>
+<rect x="616" y="874" width="365" height="36" fill="#823932" rx="3"/>
+<text x="798.5" y="898.12" fill="#fff" font-size="18" text-anchor="middle">Load / Store</text>
+<rect x="986" y="874" width="180" height="36" fill="#823932" rx="3"/>
+<text x="1076" y="898.12" fill="#fff" font-size="18" text-anchor="middle">SFU</text>
+<rect x="24" y="934" width="1152" height="46" fill="#29699a" rx="3"/>
+<text x="600" y="963.12" fill="#fff" font-size="18" text-anchor="middle">128 KB   /   Unified L1 Data Cache + Shared Memory</text>
+<rect x="24" y="990" width="282" height="40" fill="#33539d" rx="3"/>
+<text x="165" y="1016.12" fill="#fff" font-size="18" text-anchor="middle">Texture Unit</text>
+<rect x="314" y="990" width="282" height="40" fill="#33539d" rx="3"/>
+<text x="455" y="1016.12" fill="#fff" font-size="18" text-anchor="middle">Texture Unit</text>
+<rect x="604" y="990" width="282" height="40" fill="#33539d" rx="3"/>
+<text x="745" y="1016.12" fill="#fff" font-size="18" text-anchor="middle">Texture Unit</text>
+<rect x="894" y="990" width="282" height="40" fill="#33539d" rx="3"/>
+<text x="1035" y="1016.12" fill="#fff" font-size="18" text-anchor="middle">Texture Unit</text>
+<text x="600" y="1065.44" fill="#b5d4e8" font-size="16" text-anchor="middle">FP/INT = FP32 or INT32   •   RT Core and FP64 units omitted   •   NVIDIA Ada whitepaper, Fig. 5</text>
+</svg>
