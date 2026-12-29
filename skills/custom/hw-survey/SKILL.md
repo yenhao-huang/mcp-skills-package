@@ -18,8 +18,8 @@ description: 調查 GPU、CPU 或加速器的硬體架構，附架構圖及上�
 
 **整體晶片**　[圖 1](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=7) 顯示完整 AD102 的 144 個 SM。依[附錄 C 表 4](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=37)，L40 啟用 142 個，上一代 A40 為 84 個。
 
-![L40 使用的 AD102 完整晶片配置示意圖](references/templates/L40-GPU.svg)
+![L40 使用的 AD102 完整晶片配置示意圖](references/template/L40-GPU.svg)
 
 **單一 SM**　[圖 5](https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=11) 顯示 Ada SM 的四個運算分區與共用的 L1 快取及共享記憶體。
 
-![Ada SM 內部架構示意圖](references/templates/L40-SM.svg)
+![Ada SM 內部架構示意圖](references/template/L40-SM.svg)
